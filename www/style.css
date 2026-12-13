@@ -1,4 +1,4 @@
-www/style.css
+
 :root{--bg:#06173f;--sea:#0b3fd1;--sand:#f3e5b8;--coral:#ff4a36;--pearl:#f8f4ea;--mint:#35ffc8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
 body{height:100%;margin:0;background:var(--bg);color:var(--pearl);font-family:"Trebuchet MS",Verdana,sans-serif;display:flex;flex-direction:column;touch-action:none;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
