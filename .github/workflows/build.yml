@@ -1,9 +1,10 @@
-.github/workflows/build.yml
 name: Build Android APK
 
 on:
   push:
-    branches: [ main, master ]
+    branches:
+      - main
+      - master
   workflow_dispatch:
 
 jobs:
@@ -11,37 +12,38 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Baixar código do repositório
+      - name: Baixar codigo
         uses: actions/checkout@v4
 
-      - name: Configurar Node.js
+      - name: Configurar Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '20'
 
-      - name: Configurar Java 17
+      - name: Configurar Java
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Instalar dependências do Capacitor e Plugins
+      - name: Instalar dependencias
         run: npm install
 
-      - name: Criar projeto Android e sincronizar arquivos web
+      - name: Criar projeto Android
         run: |
           npx cap add android
           npm run patch
           npx cap sync android
 
-      - name: Dar permissão ao Gradle e gerar APK de Debug
+      - name: Gerar APK de Debug
         run: |
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
 
-      - name: Disponibilizar APK para download
+      - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Perolas-APK-Teste
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          
