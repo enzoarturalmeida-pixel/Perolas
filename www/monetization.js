@@ -1,4 +1,4 @@
-www/monetization.js
+
 /* =====================================================================
    monetization.js  —  AdMob (intersticial + recompensado) e
    Google Play Billing (remove_ads, starter_pack) para o Pérolas.
