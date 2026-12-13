@@ -1,0 +1,45 @@
+www/index.html
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pérolas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#06173f">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hud"><span id="sc">Pérolas: 0</span><button id="sound" aria-label="Som">🔊</button><span id="lv">♥♥♥</span></div>
+<div id="wrap">
+  <canvas id="cv" width="360" height="540"></canvas>
+  <div id="ov"><div id="card">
+  <div id="gem"></div>
+  <h1 id="ttl">Pérolas</h1>
+  <p id="msg">Explore 12 cenários, eventos surpresa e muitos bônus.</p>
+  <ul id="how">
+    <li><i style="background:#f8f4ea"></i><span><b>Pérola</b> vale 1 ponto. A cada 10, novo nível.</span></li>
+    <li><i style="background:#ff4a36"></i><span><b>Mina</b> tira uma vida. Desvie!</span></li>
+    <li><i style="background:#ffd24a"></i><span><b>Bônus</b> e <b>eventos</b>: ímã, escudo, câmera lenta, chuva de pérolas e mais.</span></li>
+  </ul>
+  <div id="stats"><div><b id="s1">0</b><span>pérolas</span></div><div><b id="s2">1</b><span>nível</span></div><div><b id="s3">0</b><span>recorde</span></div></div>
+  <div id="evb"></div>
+  <div id="rec"></div>
+  <button class="go" id="go">Começar</button>
+  <button class="go sec" id="dbl" style="display:none"></button>
+  <div class="bt2"><button class="go sec" id="shopb">Loja</button><button class="go sec" id="qb">Missões</button><button class="go sec" id="rkb">Ranking</button></div>
+</div></div>
+<div id="shop"><div id="scard">
+  <div class="sh"><h2 id="stt">Loja</h2><b id="bank">🦪 0</b></div>
+  <div class="tabs"><button data-tab="6">Ofertas</button><button data-tab="1">Barcos</button><button data-tab="2">Melhorias</button><button data-tab="3">Missões</button><button data-tab="4">Ranking</button><button data-tab="5">Eventos</button></div>
+  <div id="list"></div>
+  <button class="go sec" id="back">Voltar</button>
+</div><div id="toast"></div></div>
+</div>
+<div class="pad">
+  <button class="btn" id="bl" aria-label="Esquerda"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset="1" stop-color="#f5a623"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="url(#ga)" stroke="#fff6d6" stroke-width="2"/><circle cx="32" cy="32" r="23" fill="none" stroke="rgba(120,60,0,.2)" stroke-width="2"/><path d="M37 18 24 32l13 14" fill="none" stroke="#0a2a5e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="btn" id="br" aria-label="Direita"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset="1" stop-color="#f5a623"/></linearGradient></defs><circle cx="32" cy="32" r="29" fill="url(#gb)" stroke="#fff6d6" stroke-width="2"/><circle cx="32" cy="32" r="23" fill="none" stroke="rgba(120,60,0,.2)" stroke-width="2"/><path d="M27 18 40 32 27 46" fill="none" stroke="#0a2a5e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+<script src="monetization.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
