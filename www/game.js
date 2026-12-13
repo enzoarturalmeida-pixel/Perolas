@@ -1,4 +1,4 @@
-www/game.js 
+
 const cv=document.getElementById('cv'),cx=cv.getContext('2d'),W=360,H=540;let c=cx;
 const $=id=>document.getElementById(id);
 let best=0;try{best=+localStorage.getItem('perolas')||0}catch(e){}
